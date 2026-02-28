@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Menu - Magasin en ligne</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+</head>
+<body>
+    <header>
+        <h1>Nos Produits</h1>
+        <nav>
+            <a href="index.html">Accueil</a>
+            <a href="about.html">À propos</a>
+            <a href="menu.html">Menu</a>
+            <a href="cart.html">Panier</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+    <main class="menu-container">
+        <!-- 10 produits -->
+        <div class="product">
+            <img src="images/Produit1.jpg" alt="Produit 1">
+            <h3>Produit 1</h3>
+            <button onclick="addToCart('Produit 1')">Ajouter au panier</button>
+        </div>
+        <div class="product">
+            <img src="images/Produit2.jpg" alt="Produit 2">
+            <h3>Produit 2</h3>
+            <button onclick="addToCart('Produit 2')">Ajouter au panier</button>
+        </div>
+        <div class="product">
+            <img src="images/Produit3.jpg" alt="Produit 3">
+            <h3>Produit 3</h3>
+            <button onclick="addToCart('Produit 3')">Ajouter au panier</button>
+        </div>
+        <div class="product">
+            <img src="images/Produit4.jpg" alt="Produit 4">
+            <h3>Produit 4</h3>
+            <button onclick="addToCart('Produit 4')">Ajouter au panier</button>
+        </div>
+        <div class="product">
+            <img src="images/Produit5.jpg" alt="Produit 5">
+            <h3>Produit 5</h3>
+            <button onclick="addToCart('Produit 5')">Ajouter au panier</button>
+        </div>
+        
+    </main>
+   
+    <a href="cart.html" id="cart-link">Panier</a>
+</body>
+</html>
